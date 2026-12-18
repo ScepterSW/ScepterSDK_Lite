@@ -1,0 +1,12 @@
+{
+    "productName": "DS63",
+    "connectType":"socket",
+    "colorSensor": [
+        {
+            "type": "colordriver"
+        }    ],
+    "toFSensor": [
+        {
+            "type": "tofdriver"
+        }]
+}
